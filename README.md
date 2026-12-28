@@ -1,2 +1,2 @@
 # fpb-rivals-legal
-PB Rivals - Privacy, Terms and Support
+FPB Rivals - Privacy, Terms and Support
